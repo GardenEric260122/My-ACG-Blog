@@ -11,28 +11,35 @@ draft: false
 ---
 
 Welcome to **Shirone** (白音) — an expressive, anime-inspired blog theme crafted around **Astro 7**, **Svelte 5**, and the **Material 3 Expressive (M3E)** design system.
-
+本博客使用**Shirone**模板构建，该模板基于**Astro 7**, **Svelte 5**和**Material 3 Expressive(M3E)**设计系统构建。
 This guide walks you through post creation, frontmatter specifications, directory structure, and the full suite of built-in Markdown and MDX extensions.
+本文是一篇关于新建博文、配置元数据、规划目录结构并介绍完整的内置Markdown和MDX语法。
 
 :::tip
 Shirone renders content server-side first (SSR-first). When navigating within the site, Swup seamlessly swaps the main container while preserving the outer application shell and continuous music playback.
+Shirone采用服务端优先的渲染策略(SSR-first)，当在页面之间导航时Swup会无缝替换主容器内容，保留外部应用外壳以及音乐播放不中断。
 :::
 
 ---
 
 ## 1. Creating a New Post
+## 1. 新建一个博文
 
 You can quickly scaffold a new post with standard frontmatter using the built-in CLI command:
+你可以使用内置的CLI命令来快速生成包含标准元数据的一个新博文。
 
 ```bash
 # Create a single-file post
+# 新建一个单文件文章
 pnpm new-post my-first-post
 
 # Or create a post in a sub-directory
+# 或者在子目录下新建博文
 pnpm new-post guides/getting-started
 ```
 
 The newly created file will be placed in `src/content/posts/`.
+新创建的文件默认被放在`src/content/posts/`这个目录下。
 
 ---
 

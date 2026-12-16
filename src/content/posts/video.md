@@ -26,18 +26,22 @@ draft: false
 
 ## YouTube
 
+```::youtube{id="t5rW-ikAINw" title="YouTube视频" preload="auto"}```
 ::youtube{id="t5rW-ikAINw" title="YouTube视频" preload="auto"}
 
 ## Bilibili
 
+```::bilibili{bvid="BV17yEX6ZE3y" title="Bilibili视频" p=1 preload="auto"}```
 ::bilibili{bvid="BV17yEX6ZE3y" title="Bilibili视频" p=1 preload="auto"}
 
 ## AcFun
 
+```::acfun{acid="ac48990843" title="AcFun视频" preload="auto"}```
 ::acfun{acid="ac48990843" title="AcFun视频" preload="auto"}
 
 或使用`Artplayer`视频播放器。
 
 ## ArtPlayer
 
+```::artplayer{src="https://www.pexels.com/download/video/34653030/" title="Pixel视频" preload="auto"}```
 ::artplayer{src="https://www.pexels.com/download/video/34653030/" title="Pixel视频" preload="auto"}
